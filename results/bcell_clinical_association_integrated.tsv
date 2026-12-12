@@ -1,0 +1,6 @@
+data_source	group	metric	mean	n
+GSE125498 (bulk ssGSEA)	Long	B-cell ssGSEA	-0.00850554743464008	13
+GSE125498 (bulk ssGSEA)	Short	B-cell ssGSEA	-0.375531777918106	20
+GSE130888 (single-cell fraction)	Long	B-cell fraction	0.00532837801371527	4
+GSE130888 (single-cell fraction)	Short	B-cell fraction	0.00430371385777526	6
+GSE130888 (single-cell fraction)	HC	B-cell fraction	0.00377507482770641	3

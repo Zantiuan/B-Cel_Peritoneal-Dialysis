@@ -1,0 +1,7 @@
+﻿test	statistic	statistic_value	p_value	note
+Kruskal-Wallis (omnibus, arbitrary groups)	H	2.225	0.32869	reference omnibus test; not significant
+Jonckheere-Terpstra (asymptotic, one-sided)	J	38	0.087594	J=38 vs E[J]=27; Z=1.356; monotone HC<Short<Long hypothesis
+Jonckheere-Terpstra (permutation, B=10000)	J	38	0.082792	one-sided permutation p
+Jonckheere-Terpstra (exact, full enumeration)	J	38	0.084316	one-sided; all 60060 allocations (13!/(3!6!4!))
+KW (permutation, B=10000)	H	2.225	0.35496	matches asymptotic KW
+Long vs Short mean difference (permutation, one-sided)	diff	0.001	0.14699	mean(Long)-mean(Short)=0.001

@@ -1,0 +1,2 @@
+category	subcategory	ID	Description	GeneRatio	BgRatio	pvalue	p.adjust	qvalue	geneID	Count
+Organismal Systems	Immune system	hsa04672	Intestinal immune network for IgA production	4/65	50/9498	0.000363263220205552	0.0497670611681607	0.0470330274581926	959/3112/7852/23495	4
