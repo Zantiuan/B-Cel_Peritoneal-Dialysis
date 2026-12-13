@@ -45,12 +45,15 @@ single-cell attribution and the pseudobulk independent validation:
 - `20_b_plasma_cd24.R` — B/plasma-cell sub-cluster identification & CD24 statistics
 - `21_figures_current.R` — current-QC single-cell results & figures
 - `22_pseudobulk_validation.R` — independent pseudobulk validation of the B-cell signature
+- `23_sc_standard_qc.R` — standard single-cell QC: doublet removal (scDblFinder), ambient-RNA correction (SoupX), Harmony batch integration, resolution sensitivity, marker dot plot
 
 ### `results/`
 
 All result tables: differential expression, enrichment, PPI, single-cell cluster scores,
 per-sample B-cell fractions, trend tests, CD24 statistics, B-cell ssGSEA scores, the
-integrated clinical-association table, and the pseudobulk validation tables.
+integrated clinical-association table, the pseudobulk validation tables, and the
+standard-QC supplementary tables (doublet summary, SoupX contamination, resolution
+sensitivity, B-cell robustness).
 
 ### `figures/`
 
@@ -58,6 +61,13 @@ integrated clinical-association table, and the pseudobulk validation tables.
 - `fig2_ppi_network.png` — PPI network (Figure 2)
 - `fig3_scrna_gse130888.png` — single-cell attribution (Figure 3)
 - `fig4_bcell_gradient.png` — B-cell signal along the dialysis-age gradient (Figure 4)
+
+Supplementary figures from the standard single-cell QC pipeline (script `23`):
+
+- `supp_sc_doublet_rate.png` — doublet rate per sample (scDblFinder)
+- `supp_sc_harmony_umap.png` — Harmony UMAP by sample group and by cluster
+- `supp_sc_resolution_sensitivity.png` — B-cell fraction across clustering resolutions
+- `supp_sc_marker_dotplot.png` — marker dot plot across cell types
 
 ## Reproducing the analysis
 
